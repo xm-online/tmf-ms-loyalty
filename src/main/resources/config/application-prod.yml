@@ -19,12 +19,6 @@ logging:
     tech.jhipster: INFO
     com.icthh.xm.tmf.ms.loyalty: INFO
 
-management:
-  prometheus:
-    metrics:
-      export:
-        enabled: false
-
 spring:
   devtools:
     restart:
